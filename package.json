@@ -10,8 +10,8 @@
     "check": "npm test && npm run check:syntax && npm run test:e2e"
   },
   "devDependencies": {
-    "@playwright/test": "1.66.0",
-    "wrangler": "4.173.1"
+    "@playwright/test": "1.66.1",
+    "wrangler": "4.176.0"
   },
   "engines": {
     "node": ">=22"
